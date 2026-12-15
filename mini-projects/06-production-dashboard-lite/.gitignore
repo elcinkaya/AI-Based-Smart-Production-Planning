@@ -1,0 +1,10 @@
+# Virtual environment
+.venv/
+
+# Generated dashboard outputs
+output/
+
+# Generated MP5 input/analysis CSV and JSON files (keep sample_factory.json)
+data/*.csv
+data/raw_records_dirty.json
+data/test_records.json
